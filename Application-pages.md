@@ -4,5 +4,6 @@
 [[/images/JSPs.PNG|JSPs]]   
 From index page user can go to the form. Sending form generates result page.   
 
-Forms with all fields  
+
+All form fields  
 [[/images/Forms.PNG|JSPs]]   
