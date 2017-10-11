@@ -5,4 +5,11 @@ Define a multipart resolver in the web application’s context:
 `    <bean id="multipartResolver"`
           `class="org.springframework.web.multipart.commons.CommonsMultipartResolver">`        
     `</bean>`  
-Define properties of the resolver: uploadTempDir, maxUploadSize, maxInMemorySize.
+Define properties of the resolver: uploadTempDir, maxUploadSize, maxInMemorySize.  
+To use CommonsMultipartResolver add dependency to pom.xml file  
+`<dependency>`  
+`<groupId>commons-fileupload</groupId>`  
+`<artifactId>commons-fileupload</artifactId>`  
+`<version>1.3.3</version>`  
+`</dependency>`
+
