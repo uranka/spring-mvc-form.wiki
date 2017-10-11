@@ -4,4 +4,5 @@ Welcome to the spring-mvc-form wiki!
 [Application pages](https://github.com/uranka/spring-mvc-form/wiki/Application-pages)   
 [Controller](https://github.com/uranka/spring-mvc-form/wiki/Controller)   
 [JSP form](https://github.com/uranka/spring-mvc-form/wiki/JSP-form)  
-[Application context configuration file](https://github.com/uranka/spring-mvc-form/wiki/Application-context-configuration-file)
+[Application context configuration file](https://github.com/uranka/spring-mvc-form/wiki/Application-context-configuration-file)  
+[File upload](https://github.com/uranka/spring-mvc-form/wiki/Uploading-file)
