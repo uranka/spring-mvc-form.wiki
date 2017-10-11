@@ -2,4 +2,5 @@ Welcome to the spring-mvc-form wiki!
 
 [Web application flow](https://github.com/uranka/spring-mvc-form/wiki/Web-application-flow)   
 [Application pages](https://github.com/uranka/spring-mvc-form/wiki/Application-pages)   
-[Controller](https://github.com/uranka/spring-mvc-form/wiki/Controller)
+[Controller](https://github.com/uranka/spring-mvc-form/wiki/Controller)   
+[JSP form](https://github.com/uranka/spring-mvc-form/wiki/JSP-form)
