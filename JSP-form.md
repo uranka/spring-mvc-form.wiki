@@ -5,6 +5,6 @@ Data in the form are automatically bound to Form-backing object. The main elemen
 `<mvc:input path="username" /> `  path refers to the username property of the User class. The value input in that field is automatically set to the username property of the User class.     
 
 path attributes point to the properties of the model class   
-modelAttribute attribute points to the model class   
-   
+modelAttribute attribute points to the model class  
+`<mvc:form modelAttribute="user" action="result.do" enctype="multipart/form-data"> `     
 By default form executes a GET method to a given action.
