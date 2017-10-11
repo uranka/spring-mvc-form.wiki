@@ -1,0 +1,1 @@
+Naming convention for DD file is `{servlet-name}-servlet.xml`. Default location is in the WEB-INF folder.
