@@ -7,4 +7,9 @@ Data in the form are automatically bound to Form-backing object. The main elemen
 path attributes point to the properties of the model class   
 modelAttribute attribute points to the model class  
 `<mvc:form modelAttribute="user" action="result.do" enctype="multipart/form-data"> `     
-By default form executes a GET method to a given action.
+By default form executes a GET method to a given action.  
+### Entering dates  
+Use the @DateTimeFormat annotation on the java.time.LocalDate typed property of a model class:  
+`@DateTimeFormat(pattern="yyyy-MM-dd")  `  
+`private LocalDate birthDate;`  
+To process @DateTimeFormat annotation, define `<mvc:annotation‐driven/> `in application context configuration file (springmvcform-servlet.xml).
