@@ -12,4 +12,4 @@ By default form executes a GET method to a given action.
 Use the @DateTimeFormat annotation on the java.time.LocalDate typed property of a model class:  
 `@DateTimeFormat(pattern="yyyy-MM-dd")  `  
 `private LocalDate birthDate;`  
-To process @DateTimeFormat annotation, define `<mvc:annotation‐driven/> `in application context configuration file (springmvcform-servlet.xml).
+To process @DateTimeFormat annotation, define `<mvc:annotation‐driven/> ` in [springmvcform-servlet.xml](https://github.com/uranka/spring-mvc-form/wiki/Application-context-configuration-file)
