@@ -7,4 +7,5 @@ Default implementation class for resolving views is org.springframework.web.serv
   `<property name="prefix" value="/WEB-INF/jsp/" />`  
   `<property name="suffix" value=".jsp" />`  
 `</bean>`   
-Place all the view files in a folder under the WEB‐INF folder to prevent direct access of the pages via URL.
+Place all the view files in a folder under the WEB‐INF folder to prevent direct access of the pages via URL.  
+multipartResolver bean is neccessary for uploading files.
