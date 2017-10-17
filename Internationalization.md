@@ -1,6 +1,8 @@
 Internationalization enables easy localization.  
+
 Define validator in the annotation-driven tag:   
 `<mvc:annotation-driven validator="vvv" />   `  
+
 Also define   
 
 `<bean id="messageSource"`  
