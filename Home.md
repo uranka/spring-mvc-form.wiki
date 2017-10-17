@@ -6,4 +6,5 @@ Welcome to the spring-mvc-form wiki!
 [JSP form](https://github.com/uranka/spring-mvc-form/wiki/JSP-form)  
 [Application context configuration file](https://github.com/uranka/spring-mvc-form/wiki/Application-context-configuration-file)   
 [File upload](https://github.com/uranka/spring-mvc-form/wiki/File-upload)  
-[Validation](https://github.com/uranka/spring-mvc-form/wiki/Validation)
+[Validation](https://github.com/uranka/spring-mvc-form/wiki/Validation)  
+[Internationalization](https://github.com/uranka/spring-mvc-form/wiki/Internationalization)
