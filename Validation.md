@@ -19,4 +19,5 @@ When validation fails for an input field the background color of the field will 
 
 With this approach messages are hardcoded. They lack internationalization.   
 
-Problem: @DateTimeFormat(pattern="yyyy-MM-dd") cannot check whether the date is valid date. For valid date can check whether it is in the past (@Past validation works).
+Problem: @DateTimeFormat(pattern="yyyy-MM-dd") cannot check whether the date is valid date. Hibernate Validator does not provide full support for validating the java.time.LocalDate type of JDK8.  
+For valid date can check whether it is in the past (@Past validation works).
