@@ -15,5 +15,7 @@ When validation fails for an input field the background color of the field will 
 
 **Modify default error messages**. Set message, example for password field:  
 `@Pattern(regexp = "^[a-zA-Z]\\w{3,14}$", message = "first character must be" +`  
-        `" a letter and it must contain at least 4 characters and no more than 15 characters")`
+        `" a letter and it must contain at least 4 characters and no more than 15 characters")`   
+
+With this approach messages are hardcoded. They lack internationalization.
  
