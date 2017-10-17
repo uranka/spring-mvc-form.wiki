@@ -17,5 +17,6 @@ When validation fails for an input field the background color of the field will 
 `@Pattern(regexp = "^[a-zA-Z]\\w{3,14}$", message = "first character must be" +`  
         `" a letter and it must contain at least 4 characters and no more than 15 characters")`   
 
-With this approach messages are hardcoded. They lack internationalization.
- 
+With this approach messages are hardcoded. They lack internationalization.   
+
+Problem: @DateTimeFormat(pattern="yyyy-MM-dd") cannot check whether the date is valid date. For valid date can check whether it is in the past (@Past validation works).
