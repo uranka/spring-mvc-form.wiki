@@ -1,0 +1,1 @@
+Internationalization enables easy localization.
