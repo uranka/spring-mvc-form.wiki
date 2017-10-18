@@ -20,6 +20,6 @@ ReloadableResourceBundleMessageSource refers to a properties file that contains 
 Key in the messages.properties file should be like this **AnnotationName.ModelAttributeName.PathName**. Example:
 For the password field, which is marked with the @Pattern annotation, the key value that should be defined in the properties file will be Pattern.user.password.   
 The file messages.properties resides under the classpath of the application with the basename messages.   
-This is default properties file. For gaerman language create file messages_de_DE.properties.   
+This is default properties file. For german language create file messages_de_DE.properties.   
 de - language code   
 DE - country code   
