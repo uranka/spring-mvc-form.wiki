@@ -12,6 +12,9 @@ Home page contains two links that point to two different locales (english and ge
         `</bean>`  
     `</mvc:interceptors>`   
 
+Links contain parameter **?lang**. Example:    
+`<a href="${pageContext.request.contextPath}/form.do?lang=de_DE">German</a>`
+
 Spring tag library:   
 `<%@ taglib prefix="spring" uri="http://www.springframework.org/tags"%>`   
 is used to display message from the resource bundle. The code attribute is set to the key value that is defined in the properties file. Example:   
