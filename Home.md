@@ -7,4 +7,5 @@ Welcome to the spring-mvc-form wiki!
 [Application context configuration file](https://github.com/uranka/spring-mvc-form/wiki/Application-context-configuration-file)   
 [File upload](https://github.com/uranka/spring-mvc-form/wiki/File-upload)  
 [Validation](https://github.com/uranka/spring-mvc-form/wiki/Validation)  
-[Internationalization](https://github.com/uranka/spring-mvc-form/wiki/Internationalization)
+[Internationalization](https://github.com/uranka/spring-mvc-form/wiki/Internationalization)   
+[Localization](https://github.com/uranka/spring-mvc-form/wiki/Localization)
