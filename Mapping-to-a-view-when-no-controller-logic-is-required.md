@@ -1,2 +1,8 @@
 In application context configuration file (springmvcform-servlet.xml):  
-`<mvc:view-controller path="/home" view-name="home" />`
+`<mvc:view-controller path="/home" view-name="home" />`    
+
+index.jsp is called for http://localhost:8080/springmvcform    
+index.jsp redirects to home.jsp  
+`<c:redirect url="/home" />`
+
+
