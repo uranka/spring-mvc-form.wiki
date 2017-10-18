@@ -19,4 +19,4 @@ Links contain parameter **?lang**. Example:
 `<%@ taglib prefix="spring" uri="http://www.springframework.org/tags"%>`   
 is used to display message from the resource bundle. The code attribute is set to the key value that is defined in the properties file. Example:   
 `<spring:message code="Username"/>`  
-Value for the key Username will be read from appropriate properties file and displayed.
+Value for the key Username will be read from appropriate properties file and displayed. Which file is appropriate is determined by lang parameter.
