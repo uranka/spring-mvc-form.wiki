@@ -24,3 +24,5 @@ For the password field, which is marked with the @Pattern annotation, the key va
 The file messages.properties resides under the classpath of the application with the basename messages. This is default properties file. For german language create file **messages_de_DE.properties**.   
 de - language code   
 DE - country code   
+
+See also [project reorganization](https://github.com/uranka/spring-mvc-form/wiki/Project-reorganization).
