@@ -9,4 +9,5 @@ Welcome to the spring-mvc-form wiki!
 [Validation](https://github.com/uranka/spring-mvc-form/wiki/Validation)  
 [Internationalization](https://github.com/uranka/spring-mvc-form/wiki/Internationalization)   
 [Localization](https://github.com/uranka/spring-mvc-form/wiki/Localization)   
-[Mapping to a view when no controller logic is required](https://github.com/uranka/spring-mvc-form/wiki/Mapping-to-a-view-when-no-controller-logic-is-required)
+[Mapping to a view when no controller logic is required](https://github.com/uranka/spring-mvc-form/wiki/Mapping-to-a-view-when-no-controller-logic-is-required)   
+[Project reorganization](https://github.com/uranka/spring-mvc-form/wiki/Project-reorganization)
