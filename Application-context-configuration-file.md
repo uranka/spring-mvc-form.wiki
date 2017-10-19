@@ -8,4 +8,6 @@ Default implementation class for resolving views is org.springframework.web.serv
   `<property name="suffix" value=".jsp" />`  
 `</bean>`   
 Place all the view files in a folder under the WEB‐INF folder to prevent direct access of the pages via URL.  
-multipartResolver bean is neccessary for uploading files.
+multipartResolver bean is neccessary for uploading files.   
+
+See also [project reorganization](https://github.com/uranka/spring-mvc-form/wiki/Project-reorganization).
